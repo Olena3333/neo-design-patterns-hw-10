@@ -8,15 +8,15 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/oleksandrakurus/neo-design-patterns-hw-10.git"
+        "url": "git+https://github.com//Olena3333/neo-design-patterns-hw-10.git"
     },
     "keywords": [],
     "author": "",
     "license": "ISC",
     "bugs": {
-        "url": "https://github.com/oleksandrakurus/neo-design-patterns-hw-10/issues"
+        "url": "https:/github.com/Olena3333/neo-design-patterns-hw-10/issues"
     },
-    "homepage": "https://github.com/oleksandrakurus/neo-design-patterns-hw-10#readme",
+    "homepage": "https:/github.com//Olena3333/neo-design-patterns-hw-10#readme",
     "devDependencies": {
         "@types/node": "^24.3.0",
         "ts-node": "^10.9.2",

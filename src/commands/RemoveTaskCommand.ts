@@ -10,12 +10,16 @@ export class RemoveTaskCommand extends AbstractCommand {
   }
 
   execute(): void {
-    this.removedTask = this.taskList.removeTask(this.taskId);
+    const task = this.taskList.removeTask(this.taskId);
+    if (task) {
+      this.removedTask = structuredClone(task);
+    }
   }
 
   undo(): void {
     if (this.removedTask) {
-      this.taskList.addTask(this.removedTask);
+      this.taskList.addTask(structuredClone(this.removedTask));
     }
   }
 }
+

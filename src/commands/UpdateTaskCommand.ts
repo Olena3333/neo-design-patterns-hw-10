@@ -18,14 +18,16 @@ export class UpdateTaskCommand extends AbstractCommand {
       .getAllTasks()
       .find((task) => task.id === this.taskId);
     if (currentTask) {
-      this.oldTask = { ...currentTask };
+      this.oldTask = structuredClone(currentTask);
       this.taskList.updateTask(this.taskId, this.updates);
     }
   }
 
   undo(): void {
     if (this.oldTask) {
-      this.taskList.updateTask(this.taskId, this.oldTask);
+      this.taskList.removeTask(this.taskId);
+      this.taskList.addTask(structuredClone(this.oldTask));
     }
   }
 }
+
